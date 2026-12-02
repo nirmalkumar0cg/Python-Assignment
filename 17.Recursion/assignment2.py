@@ -58,7 +58,6 @@
 # Output: True
 
 
-# print(is_palindrome('level'))
 
 # 4. Count a Character in a String
 # Write a recursive function that accepts a string and a character. Return how many times that character appears in the string. Treat uppercase and lowercase characters as different.
@@ -66,6 +65,7 @@
 # Example:
 # Input: programming, m
 # Output: 2
+
 
 
 # 5. Find the Greatest Common Divisor
@@ -109,12 +109,7 @@
 # Input: 13
 # Output: 1101
 
-# def to_binary(n):
-#     if n < 2:
-#         return str(n)
-#     return to_binary(n // 2) + str(n % 2)
 
-# print(to_binary(13))
 
 
 # 9. Check Whether a String Contains Only Digits
@@ -123,7 +118,6 @@
 # Example:
 # Input: 50291
 # Output: True
-
 
 
 

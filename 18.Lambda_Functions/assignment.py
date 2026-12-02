@@ -104,3 +104,4 @@
 # final_price = lambda x,y: x-(x*y/100)
 
 # print(final_price(1000,10))
+

@@ -171,8 +171,8 @@
 # 3 4 6
 # # Output: {2, 4} (any order)
 
-s1 = {1,2,3,4}
-s2 = {2,3,5}
-s3 = {3,4,6}
+# s1 = {1,2,3,4}
+# s2 = {2,3,5}
+# s3 = {3,4,6}
 
-print((s1&s2|s2&s3|s3&s1)-(s1&s2&s3))
+# print((s1.intersection(s2).union(s2.intersection(s3)).union(s3.intersection(s1)))-(s1.intersection(s2).intersection(s3)))

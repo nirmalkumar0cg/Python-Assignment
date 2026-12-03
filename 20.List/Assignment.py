@@ -10,9 +10,9 @@
 # First: 12
 # Last: 25
 
-l = [5,12,7,19,4,25]
-print(l[0])
-print(l[-1])
+# l = [5,12,7,19,4,25]
+# print(l[0])
+# print(l[-1])
 
 # 2. Find an Item by Position
 # Problem statement: Given a list of colors and a position, print the color at that position. Positions start at 0.
